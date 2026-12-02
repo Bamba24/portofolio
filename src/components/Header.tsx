@@ -75,7 +75,7 @@ export default function Header() {
         >
           <div className="relative w-8 h-8 rounded-full overflow-hidden border border-zinc-300 dark:border-white/15 shrink-0">
             <img
-              src="/images/pp.png"
+              src="/images/bamba-profile.jpg"
               alt="Bamba Diagne"
               className="w-full h-full object-cover"
             />

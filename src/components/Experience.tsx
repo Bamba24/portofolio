@@ -44,18 +44,18 @@ export default function Experience() {
       descriptionEn:
         "Full technical immersion within Xarala Academy's engineering team (20,000+ learners), actively contributing to production applications including the e-learning platform and the business management CRM redesign.",
       missions: [
-        "Refonte et migration frontend du CRM de gestion de stock et de ventes (passage de templates HTML Django/Python vers Next.js avec TanStack Query, TanStack Table, Zustand et Zod) et liaison avec le backend",
-        "Contribution au développement de nouvelles fonctionnalités sur la plateforme e-learning Xarala Academy (+20 000 apprenants) avec Next.js, GraphQL, Redux, TanStack Query et TanStack Table",
-        "Collaboration d'équipe en méthodologie agile Scrum, revues de code et intégration continue via GitLab",
-        "Intégration et consommation d'APIs sécurisées avec TypeScript, validation des données et requêtes GraphQL / REST"
+        "Refonte et migration frontend du CRM de gestion de stock et de ventes (passage de templates HTML Python/Django vers une architecture Next.js conteneurisée avec Docker et reliée au backend)",
+        "Contribution au développement de nouvelles fonctionnalités sur la plateforme e-learning Xarala Academy (+20 000 apprenants) avec Next.js, React, TypeScript et Redux",
+        "Collaboration d'équipe en méthodologie agile Scrum, revues de code et déploiement continu via Docker et GitLab CI",
+        "Intégration d'APIs sécurisées avec TypeScript et optimisation des performances en production"
       ],
       missionsEn: [
-        "Frontend redesign and migration of the Stock & Sales CRM (moving from Django/Python HTML templates to Next.js with TanStack Query, TanStack Table, Zustand, and Zod) connected to the backend",
-        "Feature development on the production Xarala Academy e-learning platform (20,000+ learners) using Next.js, GraphQL, Redux, TanStack Query, and TanStack Table",
-        "Agile Scrum team collaboration, peer code reviews, and CI workflows on GitLab",
-        "Secure API integration and data handling with TypeScript, schema validation, and GraphQL / REST endpoints"
+        "Frontend redesign and migration of the Stock & Sales CRM (moving from Python/Django HTML templates to a Dockerized Next.js architecture connected to the backend)",
+        "Feature development on the production Xarala Academy e-learning platform (20,000+ learners) using Next.js, React, TypeScript, and Redux",
+        "Agile Scrum team collaboration, peer code reviews, and continuous deployment workflows via Docker and GitLab CI",
+        "Secure API integration with TypeScript and production performance optimization"
       ],
-      stack: ["Next.js", "React", "TypeScript", "GraphQL", "Redux", "TanStack Query", "TanStack Table", "Zustand", "Zod", "Python", "PostgreSQL", "GitLab"]
+      stack: ["Next.js", "React", "TypeScript", "Redux", "TailwindCSS", "Python", "PostgreSQL", "Docker", "GitLab CI"]
     },
     {
       id: 1,

@@ -54,15 +54,15 @@ export default function Hero() {
       icon: <Server size={16} className="text-amber-500 dark:text-amber-400" />,
       titleFr: "Backend Node.js, Express & NestJS",
       titleEn: "Backend Node.js, Express & NestJS",
-      descFr: "APIs REST/GraphQL sécurisées, modélisation PostgreSQL/MySQL avec Prisma et clean architecture.",
-      descEn: "Secure REST/GraphQL APIs, PostgreSQL/MySQL schema modeling with Prisma, and clean architecture."
+      descFr: "APIs sécurisées et performantes, modélisation PostgreSQL/MySQL avec Prisma et clean architecture.",
+      descEn: "Secure and scalable APIs, PostgreSQL/MySQL schema modeling with Prisma, and clean architecture."
     },
     {
       icon: <Globe size={16} className="text-amber-500 dark:text-amber-400" />,
       titleFr: "Frontend React & Next.js",
       titleEn: "Frontend React & Next.js",
-      descFr: "Interfaces dynamiques App Router, SSR/SSG, TanStack Query, validation Zod et optimisation SEO.",
-      descEn: "Dynamic App Router UIs, SSR/SSG, TanStack Query, Zod schema validation, and SEO optimization."
+      descFr: "Interfaces web modernes (SSR/SSG), TypeScript, gestion d'état avancée et optimisation SEO.",
+      descEn: "Modern web interfaces (SSR/SSG), TypeScript, advanced state management, and SEO optimization."
     },
     {
       icon: <Smartphone size={16} className="text-amber-500 dark:text-amber-400" />,
@@ -276,28 +276,28 @@ export default function Hero() {
             </div>
           </motion.div>
 
-          {/* CARTE 2 (4 COLONNES) : PORTRAIT & MÉTRIQUES DE PRODUCTION */}
+          {/* CARTE 2 (4 COLONNES) : PORTRAIT PLEINE HAUTEUR & MÉTRIQUES DE PRODUCTION */}
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.45, delay: 0.08 }}
-            className="lg:col-span-4 bento-card p-5 flex flex-col justify-between relative overflow-hidden group"
+            className="lg:col-span-4 bento-card p-4 sm:p-5 flex flex-col justify-between relative overflow-hidden group"
           >
-            {/* Portrait Frame */}
-            <div className="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-white/10 mb-4">
+            {/* Portrait Frame — Prend toute la hauteur disponible de la carte */}
+            <div className="relative flex-1 min-h-[360px] sm:min-h-[420px] lg:min-h-[340px] w-full rounded-xl overflow-hidden bg-[#3bb2a3] border border-zinc-200/80 dark:border-white/10 mb-3.5">
               <img
-                src="/images/pp.png"
+                src="/images/bamba-profile.jpg"
                 alt="Mouhamadou Bamba Diagne"
-                className="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500"
+                className="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/65 via-black/20 to-transparent" />
               <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white">
-                <span className="text-xs font-mono font-semibold bg-black/60 backdrop-blur-md px-2.5 py-1 rounded-md border border-white/15">
+                <span className="text-xs font-mono font-semibold bg-black/65 backdrop-blur-md px-2.5 py-1 rounded-md border border-white/15">
                   @Bamba24
                 </span>
                 <button
                   onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}
-                  className="text-[11px] font-semibold bg-amber-500 text-zinc-950 px-2.5 py-1 rounded-md flex items-center gap-1 hover:bg-amber-400 transition-colors cursor-pointer"
+                  className="text-[11px] font-semibold bg-amber-500 text-zinc-950 px-2.5 py-1 rounded-md flex items-center gap-1 hover:bg-amber-400 transition-colors cursor-pointer shadow-sm"
                 >
                   <span>{isEn ? "See Work" : "Voir Projets"}</span>
                   <ArrowRight size={11} />

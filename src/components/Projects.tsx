@@ -45,28 +45,28 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
         "Complete frontend redesign and modernization of a stock and point-of-sale CRM. Originally built with Python Django and server-rendered HTML templates, the goal was to migrate to a modern Next.js frontend architecture and connect it to the existing backend.",
       challengeFr: "Passer d'une application monolithique Python/Django basée sur des templates HTML à une interface frontend Next.js découplée, rapide et ergonomique, tout en assurant la liaison complète avec le backend.",
       challengeEn: "Transition from a monolithic Python/Django application using HTML templates to a fast, decoupled Next.js frontend while ensuring seamless integration with the backend.",
-      solutionFr: "Refonte complète de l'interface sous Next.js (App Router) connectée à l'API backend Python/Django via TanStack Query, tableaux de données dynamiques avec TanStack Table, gestion d'état avec Zustand, validation stricte avec Zod, filtres synchronisés dans l'URL avec nuqs et conteneurisation Docker.",
-      solutionEn: "Complete UI rewrite with Next.js (App Router) connected to the Python/Django backend API via TanStack Query, dynamic data tables with TanStack Table, client state with Zustand, strict validation with Zod, URL-synced filters with nuqs, and Docker containerization.",
+      solutionFr: "Refonte complète de l'interface sous Next.js et TypeScript connectée à l'API backend existante, avec tableaux de pilotage dynamiques, gestion fluide des flux de caisse et conteneurisation Docker pour un déploiement reproductible.",
+      solutionEn: "Complete UI rewrite with Next.js and TypeScript connected to the existing backend API, featuring dynamic management dashboards, smooth POS workflows, and Docker containerization for reproducible deployment.",
       image: "/images/gestion-stock-crm.png",
       imagePosition: "contain",
       category: "Web Frontend",
       featured: true,
-      technologies: ["Next.js", "TypeScript", "TanStack Query", "TanStack Table", "Zustand", "Zod", "nuqs", "TailwindCSS", "Docker"],
+      technologies: ["Next.js", "TypeScript", "TailwindCSS", "Docker"],
       demo: "https://crm2.noflai.com/",
       featuresFr: [
-        "Migration de templates HTML Django/Python vers une architecture moderne Next.js (App Router)",
-        "Liaison complète avec le backend et synchronisation des données via TanStack Query",
-        "Suivi précis des stocks, alertes de seuil et enregistrement des ventes (POS)",
-        "Tableaux de données avancés avec TanStack Table (tris, paginations, filtres URL nuqs)",
-        "Validation stricte des formulaires avec Zod et gestion d'état client avec Zustand",
+        "Migration de templates HTML Python/Django vers une architecture moderne Next.js",
+        "Liaison complète et sécurisée avec le backend existant",
+        "Suivi précis des stocks en temps réel et alertes de seuil",
+        "Enregistrement des ventes (POS) et pilotage des agents / caisses",
+        "Tableaux de bord interactifs avec recherche multicritères et exports",
         "Conteneurisation avec Docker pour un déploiement reproductible"
       ],
       featuresEn: [
-        "Migration from Django/Python HTML templates to a modern Next.js (App Router) frontend",
-        "Full backend integration and asynchronous data synchronization via TanStack Query",
-        "Inventory tracking, low-stock alerts, and point-of-sale (POS) workflows",
-        "Advanced data tables with TanStack Table (sorting, pagination, nuqs URL filters)",
-        "Strict form validation with Zod and client state management with Zustand",
+        "Migration from Python/Django HTML templates to a modern Next.js frontend",
+        "Full and secure integration with the existing backend",
+        "Real-time inventory tracking and low-stock threshold alerts",
+        "Point-of-sale (POS) sales logging and cashier / agent supervision",
+        "Interactive management dashboards with search, filters, and exports",
         "Docker containerization for reproducible deployment"
       ],
       status: "Terminé",
@@ -77,30 +77,30 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
       titleFr: "Xarala Academy — Plateforme e-learning (+20 000 apprenants)",
       titleEn: "Xarala Academy — E-learning Platform (20,000+ learners)",
       descriptionFr:
-        "Contribution au développement de la plateforme Xarala Academy, acteur majeur de la formation tech en Afrique francophone (plus de 20 000 apprenants). Implémentation continue de nouvelles fonctionnalités et gestion de données complexes en production.",
+        "Contribution au développement de la plateforme Xarala Academy, acteur majeur de la formation tech en Afrique francophone (plus de 20 000 apprenants). Implémentation continue de nouvelles fonctionnalités et évolution de l'interface en production.",
       descriptionEn:
-        "Contributing to Xarala Academy, a major EdTech platform in French-speaking Africa (20,000+ learners). Ongoing implementation of production features and complex data management.",
+        "Contributing to Xarala Academy, a major EdTech platform in French-speaking Africa (20,000+ learners). Ongoing implementation of production features and UI improvements.",
       challengeFr: "Faire évoluer une plateforme e-learning en production utilisée par plus de 20 000 apprenants, en garantissant zéro régression, une gestion d'état fluide et des performances optimales.",
       challengeEn: "Evolve an active production e-learning platform used by over 20,000 learners, shipping features with zero regressions, smooth state management, and high performance.",
-      solutionFr: "Développement et intégration de modules sous Next.js et TypeScript, consommation d'API GraphQL, gestion d'état avec Redux et TanStack Query, tableaux complexes avec TanStack Table et intégration continue via GitLab CI.",
-      solutionEn: "Developing and integrating modules with Next.js and TypeScript, consuming GraphQL APIs, managing state with Redux and TanStack Query, rendering data grids with TanStack Table, and deploying via GitLab CI.",
+      solutionFr: "Développement et intégration de modules sous Next.js, React, TypeScript et Redux, au sein d'un environnement conteneurisé avec Docker et déployé en continu via GitLab CI.",
+      solutionEn: "Developing and integrating modules with Next.js, React, TypeScript, and Redux within a Dockerized environment deployed continuously via GitLab CI.",
       image: "/images/xarala-image-site.png",
       imagePosition: "contain",
       category: "Web",
       featured: true,
-      technologies: ["Next.js", "React", "TypeScript", "GraphQL", "Redux", "TanStack Query", "TanStack Table", "TailwindCSS", "GitLab CI"],
+      technologies: ["Next.js", "React", "TypeScript", "Redux", "TailwindCSS", "Docker", "GitLab CI"],
       demo: "https://www.xarala.co/",
       featuresFr: [
-        "Développement de fonctionnalités sur une plateforme en production (+20 000 apprenants)",
-        "Intégration de requêtes GraphQL et gestion du cache serveur avec TanStack Query",
-        "Gestion d'état global avec Redux et tableaux interactifs avec TanStack Table",
-        "Collaboration agile Scrum, revues de code et pipelines CI/CD sur GitLab"
+        "Développement de nouvelles fonctionnalités sur une plateforme en production (+20 000 apprenants)",
+        "Gestion d'état global avec Redux et optimisation des parcours apprenants",
+        "Interfaces réactives et performantes avec Next.js, TypeScript et Tailwind CSS",
+        "Collaboration agile Scrum, revues de code et pipelines CI/CD avec Docker et GitLab CI"
       ],
       featuresEn: [
         "Feature development on a live production platform (20,000+ learners)",
-        "GraphQL API integration and server-cache synchronization with TanStack Query",
-        "Global state management with Redux and interactive data grids with TanStack Table",
-        "Agile Scrum collaboration, peer code reviews, and GitLab CI/CD workflows"
+        "Global state management with Redux and learner workflow optimization",
+        "Responsive, high-performance interfaces built with Next.js, TypeScript, and Tailwind CSS",
+        "Agile Scrum collaboration, peer code reviews, and Docker / GitLab CI workflows"
       ],
       status: "Production",
       statusEn: "Production"
@@ -115,16 +115,16 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
         "Modern fullstack application for reading and listening to the Holy Quran. Built with a reactive Next.js / TypeScript frontend and a robust NestJS backend API powering surah datasets and audio streaming.",
       challengeFr: "Développer une architecture fullstack découplée avec un frontend réactif et une API backend NestJS performante gérant les flux audio continus et la structuration des sourates.",
       challengeEn: "Build a decoupled fullstack architecture with a responsive Next.js frontend and a performant NestJS backend API handling continuous audio streaming and surah datasets.",
-      solutionFr: "Architecture découplée complète : frontend réactif développé en Next.js (SSR / SSG) avec TailwindCSS et lecteur audio persistant, connecté à une API backend structurée et modulaire sous NestJS avec TypeScript.",
-      solutionEn: "Full decoupled architecture: Next.js frontend (SSR / SSG) styled with TailwindCSS and persistent audio player, connected to a modular NestJS TypeScript backend API.",
+      solutionFr: "Architecture découplée complète : frontend réactif développé en Next.js avec TailwindCSS et lecteur audio persistant, connecté à une API backend modulaire sous NestJS et Node.js.",
+      solutionEn: "Full decoupled architecture: Next.js frontend styled with TailwindCSS and persistent audio player, connected to a modular NestJS and Node.js backend API.",
       image: "/images/coran.png",
       imagePosition: "contain",
       category: "Fullstack",
       featured: true,
-      technologies: ["Next.js", "NestJS", "TypeScript", "Node.js", "TailwindCSS", "REST API"],
+      technologies: ["Next.js", "NestJS", "Node.js", "TypeScript", "TailwindCSS"],
       featuresFr: [
         "Architecture Fullstack terminée : Frontend Next.js & Backend NestJS",
-        "API REST structurée et modulaire sous NestJS",
+        "API backend structurée et modulaire sous NestJS et Node.js",
         "Lecture complète du texte des sourates en arabe et traductions",
         "Écoute audio en continu avec lecteur persistant",
         "Recherche rapide, filtres et mise en favoris",
@@ -132,7 +132,7 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
       ],
       featuresEn: [
         "Completed Fullstack Architecture: Next.js Frontend & NestJS Backend",
-        "Modular and structured REST API built with NestJS",
+        "Modular and structured backend API built with NestJS and Node.js",
         "Complete surah text reading with translations",
         "Continuous audio streaming with persistent player",
         "Fast search, filters, and bookmarking",
@@ -151,29 +151,27 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
         "My bilingual (FR/EN) software engineering blog: in-depth tutorials, hands-on insights on Next.js, API architecture, databases, DevOps, and Cloud.",
       challengeFr: "Construire un blog ultra-rapide, parfaitement indexé par Google (SEO) et partageable proprement avec des aperçus riches sur les réseaux sociaux.",
       challengeEn: "Build an ultra-fast blog with optimal Google SEO indexing and rich Open Graph / Twitter Card social share previews.",
-      solutionFr: "Next.js App Router avec pré-rendu statique des articles (SSG via generateStaticParams), métadonnées dynamiques, routes internationalisées (/fr, /en) et accessibilité soignée.",
-      solutionEn: "Next.js App Router with static generation (SSG), dynamic metadata generation, localized routes (/fr, /en), and accessibility compliance.",
+      solutionFr: "Développement sous Next.js et TypeScript avec pré-rendu statique des articles (SSG), métadonnées dynamiques, routes internationalisées (FR/EN) et déploiement continu sur Vercel.",
+      solutionEn: "Built with Next.js and TypeScript using static generation (SSG), dynamic metadata, localized FR/EN routes, and continuous deployment on Vercel.",
       image: "/images/bambadev-image.png",
       imagePosition: "contain",
       category: "Web",
       featured: true,
-      technologies: ["Next.js", "TypeScript", "TailwindCSS", "next-international", "Vercel"],
+      technologies: ["Next.js", "TypeScript", "TailwindCSS", "Vercel"],
       demo: "https://bamba-dev.vercel.app/en/posts",
       featuresFr: [
-        "Articles pré-rendus statiquement avec generateStaticParams",
-        "Génération automatique des balises Open Graph et Twitter Cards par article",
+        "Articles pré-rendus statiquement (SSG) pour un chargement instantané",
+        "Génération automatique des balises SEO, Open Graph et Twitter Cards",
         "Support bilingue complet FR / EN avec routes localisées",
-        "Moteur de recherche et filtrage par tags",
-        "Mode sombre natif et typographie éditoriale",
-        "Conformité accessibilité (skip links, ARIA)"
+        "Moteur de recherche et filtrage par thématiques",
+        "Mode sombre natif et typographie éditoriale soignée"
       ],
       featuresEn: [
-        "Statically pre-rendered articles with generateStaticParams",
-        "Dynamic Open Graph and Twitter Cards per post and locale",
+        "Statically pre-rendered articles (SSG) for instant page loads",
+        "Dynamic SEO, Open Graph, and Twitter Card metadata per post",
         "Complete bilingual FR / EN support with localized paths",
-        "Fast search and tag-based filtering",
-        "Native dark mode and refined typography",
-        "Accessibility compliance (skip links, ARIA)"
+        "Fast search and topic-based filtering",
+        "Native dark mode and refined editorial typography"
       ],
       status: "Production",
       statusEn: "Production"
@@ -183,33 +181,31 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
       titleFr: "Plateforme E-commerce Fullstack Next.js, Prisma & MySQL",
       titleEn: "E-Commerce Platform — Fullstack Next.js, Prisma & MySQL",
       descriptionFr:
-        "Plateforme e-commerce complète développée intégralement en architecture fullstack avec Next.js (App Router, Server Components & Server Actions), connectée à une base de données relationnelle MySQL via l'ORM Prisma.",
+        "Plateforme e-commerce complète développée en architecture fullstack avec Next.js et TypeScript, connectée à une base de données relationnelle MySQL via Prisma avec génération automatique de factures PDF.",
       descriptionEn:
-        "Full-fledged e-commerce platform built end-to-end with fullstack Next.js (App Router, Server Components & Server Actions), powered by Prisma ORM and a relational MySQL database.",
-      challengeFr: "Concevoir une solution e-commerce 100% fullstack Next.js avec gestion synchronisée des flux d'achats, panier en temps réel et modélisation relationnelle robuste sous MySQL.",
-      challengeEn: "Engineer a 100% fullstack Next.js e-commerce solution with synchronized checkout flows, real-time cart state, and robust MySQL relational modeling.",
-      solutionFr: "Stack full Next.js avec Server Actions pour les mutations de données, validation typée de bout en bout avec TypeScript, modélisation relationnelle avec Prisma ORM et persistance des catalogues, commandes et utilisateurs sous MySQL.",
-      solutionEn: "Full Next.js stack utilizing Server Actions for data mutations, end-to-end TypeScript validation, Prisma ORM schema modeling, and MySQL persistence for catalog, orders, and users.",
+        "Full-fledged e-commerce platform built with fullstack Next.js and TypeScript, connected to a relational MySQL database via Prisma with automated PDF invoice generation.",
+      challengeFr: "Concevoir une solution e-commerce fullstack avec gestion synchronisée des flux d'achats, automatisation de la facturation et modélisation relationnelle robuste sous MySQL.",
+      challengeEn: "Engineer a fullstack e-commerce solution with synchronized checkout flows, automated invoicing, and robust MySQL relational modeling.",
+      solutionFr: "Architecture fullstack Next.js et TypeScript de bout en bout, modélisation relationnelle avec Prisma et persistance des catalogues, commandes et utilisateurs sous MySQL, déployée sur Railway.",
+      solutionEn: "End-to-end Next.js and TypeScript fullstack architecture, relational modeling with Prisma, and MySQL persistence for catalog, orders, and users, deployed on Railway.",
       image: "/images/e-commerce.png",
       imagePosition: "contain",
       category: "Fullstack",
       featured: true,
-      technologies: ["Next.js", "Prisma", "MySQL", "TypeScript", "TailwindCSS", "Server Actions"],
+      technologies: ["Next.js", "TypeScript", "Prisma", "MySQL", "TailwindCSS", "Railway"],
       featuresFr: [
-        "Architecture Fullstack 100% Next.js (App Router & Server Actions)",
-        "Modélisation de base de données relationnelle MySQL avec Prisma ORM",
+        "Architecture Fullstack Next.js & TypeScript",
+        "Modélisation de base de données relationnelle MySQL avec Prisma",
         "Catalogue interactif avec filtres par catégorie et prix",
-        "Gestion d'état du panier d'achat et tunnel de commande optimisé",
-        "Dashboard d'administration pour la gestion des produits et commandes",
-        "Interface responsive et performante optimisée pour la conversion"
+        "Automatisation des ventes et génération automatique de factures PDF",
+        "Dashboard d'administration pour la gestion des produits et commandes"
       ],
       featuresEn: [
-        "100% Next.js Fullstack Architecture (App Router & Server Actions)",
-        "Relational MySQL database modeling with Prisma ORM",
+        "Fullstack Next.js & TypeScript architecture",
+        "Relational MySQL database modeling with Prisma",
         "Interactive catalog with category and price filters",
-        "Real-time shopping cart state management and optimized checkout flow",
-        "Admin dashboard for product and order management",
-        "High-performance responsive interface optimized for conversion"
+        "Sales automation and automatic PDF invoice generation",
+        "Admin dashboard for product and order management"
       ],
       status: "Terminé",
       statusEn: "Completed"
@@ -222,25 +218,25 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
         "Application d'entreprise fullstack avec architecture découplée en cours de formation : API backend sous Java Spring Boot et interface réactive sous Next.js.",
       descriptionEn:
         "Enterprise fullstack application under training: backend API with Java Spring Boot paired with a Next.js frontend.",
-      challengeFr: "Structurer une API REST d'entreprise respectant les standards de clean architecture avec persistance JPA / Hibernate.",
-      challengeEn: "Structure an enterprise REST API following clean architecture principles with JPA / Hibernate persistence.",
-      solutionFr: "Backend Java Spring Boot avec Spring Security, Spring Data JPA et frontend Next.js en TypeScript pour l'interaction utilisateur.",
-      solutionEn: "Java Spring Boot backend with Spring Security and Spring Data JPA, connected to a Next.js TypeScript frontend.",
+      challengeFr: "Structurer une API REST d'entreprise respectant les standards de clean architecture avec persistance relationnelle PostgreSQL.",
+      challengeEn: "Structure an enterprise REST API following clean architecture principles with PostgreSQL relational persistence.",
+      solutionFr: "Backend Java Spring Boot sécurisé connecté à PostgreSQL et conteneurisé avec Docker, couplé à un frontend Next.js en TypeScript.",
+      solutionEn: "Secured Java Spring Boot backend connected to PostgreSQL and containerized with Docker, paired with a Next.js TypeScript frontend.",
       image: "/images/default-project.svg",
       imagePosition: "center",
       category: "Fullstack",
-      technologies: ["Java", "Spring Boot", "Next.js", "PostgreSQL", "Docker"],
+      technologies: ["Java", "Spring Boot", "Next.js", "TypeScript", "PostgreSQL", "Docker"],
       featuresFr: [
         "API RESTful architecturée selon les principes SOLID",
         "Authentification sécurisée par JWT",
-        "Gestion des entités relationnelles avec Spring Data JPA",
-        "Frontend réactif Next.js avec validation typée"
+        "Persistance relationnelle sous PostgreSQL et conteneurisation Docker",
+        "Frontend réactif Next.js & TypeScript"
       ],
       featuresEn: [
         "RESTful API following SOLID principles",
         "JWT-based secure authentication",
-        "Relational entity management with Spring Data JPA",
-        "Reactive Next.js frontend with typed validation"
+        "PostgreSQL relational persistence and Docker containerization",
+        "Reactive Next.js & TypeScript frontend"
       ],
       status: "En cours",
       statusEn: "In progress"
@@ -250,24 +246,24 @@ export default function Projects({ onSelectProject }: ProjectsProps) {
       titleFr: "Application Python Django & Angular",
       titleEn: "Python Django & Angular Application",
       descriptionFr:
-        "Application web fullstack en cours de formation combinant le framework Python Django pour la logique métier et l'écosystème modulaire d'Angular pour l'UI.",
+        "Application web fullstack en cours de formation combinant le framework Python Django pour la logique métier et Angular pour l'interface utilisateur.",
       descriptionEn:
-        "Fullstack web app under training combining Python Django for business logic and Angular for the UI.",
+        "Fullstack web app under training combining Python Django for business logic and Angular for the user interface.",
       image: "/images/default-project.svg",
       imagePosition: "center",
       category: "Fullstack",
       technologies: ["Python", "Django", "Angular", "TypeScript", "PostgreSQL"],
       featuresFr: [
-        "Backend développé avec Django REST Framework (DRF)",
-        "Administration native et ORM Django",
-        "Frontend développé sous Angular avec TypeScript",
-        "Sécurisation des requêtes et tokens d'authentification"
+        "Backend API développé avec Python et Django",
+        "Persistance relationnelle sous PostgreSQL",
+        "Frontend modulaire développé sous Angular et TypeScript",
+        "Sécurisation des accès et authentification par tokens"
       ],
       featuresEn: [
-        "Backend built with Django REST Framework (DRF)",
-        "Native Django admin and ORM integration",
-        "Angular frontend with TypeScript modules",
-        "Secured requests and token authentication"
+        "Backend API built with Python and Django",
+        "Relational persistence powered by PostgreSQL",
+        "Modular Angular frontend built with TypeScript",
+        "Secured endpoints and token authentication"
       ],
       status: "En cours",
       statusEn: "In progress"
